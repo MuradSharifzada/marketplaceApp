@@ -3,6 +3,7 @@ package com.marketplace.entity;
 import jakarta.persistence.*;
 import lombok.Data;
 
+@Entity
 @Data
 @Table(name = "cart_items")
 public class CartItem {
